@@ -1,0 +1,15 @@
+{
+	"item.citycredits.smartphone": "Smartphone",
+	"gui.citycredits.phone.title": "Smartphone",
+	"gui.citycredits.phone.refresh": "Refresh",
+	"gui.citycredits.phone.close": "Close",
+	"commands.city.balance": "Balance - cash: $%s, bank: $%s, debt: $%s, rating: %s, wanted: %s",
+	"commands.city.district_set": "District set to: %s",
+	"commands.city.money_added": "Granted $%s",
+	"commands.city.repaid": "Repaid $%s",
+	"message.citycredits.started": "Welcome to the city! Starting capital: $%s. Pick a district with the realtor (coming soon).",
+	"message.citycredits.already_started": "Game already started.",
+	"message.citycredits.interest": "Loan interest charged: $%s. Total debt: $%s.",
+	"message.citycredits.overdue_warning": "2 days overdue! Your house is at risk of confiscation and collectors are coming.",
+	"message.citycredits.debt_cleared": "Loan fully repaid! Credit rating increased."
+}

@@ -1,25 +1,22 @@
 {
 	"schemaVersion": 1,
 	"id": "citycredits",
-	"version": "${version}",
-	"name": "City Life Credits",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"version": "0.1.0",
+	"name": "City Life: Credits & Casino",
+	"description": "City life economy mod: districts, banks, credits, casino, heists.",
 	"authors": [
-		"Me!"
+		"tungdadaw"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
+	"contact": {},
 	"license": "CC0-1.0",
 	"icon": "assets/citycredits/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.citycredits.CityLifeCredits"
+			"com.citycredits.CityCreditsMod"
 		],
 		"client": [
-			"com.citycredits.client.CityLifeCreditsClient"
+			"com.citycredits.client.CityCreditsClient"
 		]
 	},
 	"mixins": [
@@ -30,7 +27,7 @@
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.20.1",
+		"fabricloader": ">=0.15.0",
 		"minecraft": "~1.20.1",
 		"java": ">=17",
 		"fabric-api": "*"

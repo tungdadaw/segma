@@ -1,0 +1,15 @@
+{
+	"item.citycredits.smartphone": "Смартфон",
+	"gui.citycredits.phone.title": "Смартфон",
+	"gui.citycredits.phone.refresh": "Обновить",
+	"gui.citycredits.phone.close": "Закрыть",
+	"commands.city.balance": "Баланс — наличные: $%s, банк: $%s, долг: $%s, рейтинг: %s, розыск: %s",
+	"commands.city.district_set": "Район установлен: %s",
+	"commands.city.money_added": "Выдано $%s",
+	"commands.city.repaid": "Погашено $%s",
+	"message.citycredits.started": "Добро пожаловать в город! Стартовый капитал: $%s. Выберите район у риэлтора (скоро).",
+	"message.citycredits.already_started": "Игра уже начата.",
+	"message.citycredits.interest": "Начислены проценты по кредиту: $%s. Общий долг: $%s.",
+	"message.citycredits.overdue_warning": "Просрочка 2 дня! Ваш дом под угрозой конфискации, за вами вышлют коллекторов.",
+	"message.citycredits.debt_cleared": "Кредит полностью погашен! Рейтинг повышен."
+}
